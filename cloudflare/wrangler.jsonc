@@ -1,0 +1,11 @@
+{
+  "name": "str-to-img",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "routes": [{ "pattern": "str-to-img.kajindowsxp.com/*", "zone_name": "kajindowsxp.com" }],
+  "observability": { "enabled": true },
+  "rules": [{ "type": "Data", "globs": ["**/*.png"], "fallthrough": true }],
+  // 生成済み PNG のキャッシュ（キー: text の SHA-256）
+  "kv_namespaces": [{ "binding": "IMAGES", "id": "dd2a386026f04468b9aa64a66a6fd23b" }]
+}
